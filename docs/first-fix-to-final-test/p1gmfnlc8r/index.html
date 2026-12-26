@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#03102C">
+<title>First Fix to Final Test · Your Access</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#F7FBFD;--alt:#EDF5FB;--card:#FFFFFF;--chip:#EAF1F8;--texto:#071123;--titlu:#0C1D40;--texto2:#545E6F;--linie:#D7DFE8;--cta1:#024DD6;--cta2:#2981FB;--verde:#00A159;--auriu:#F1BA4B;--inchis1:#03102C;--inchis2:#000418}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fondo);color:var(--texto);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.15;color:var(--titlu)}
+.top{background:linear-gradient(180deg,var(--inchis1),var(--inchis2));color:#fff;text-align:center;padding:34px 16px 30px}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--auriu);color:var(--auriu);padding:6px 14px;border-radius:99px}
+.top h1{color:#fff;font-weight:800;font-size:clamp(24px,5.5vw,38px);margin:14px auto 10px;max-width:860px;text-wrap:balance}
+.top h1 span{color:var(--cta2)}
+.top p{max-width:660px;margin:0 auto;color:#C9D6EA;font-size:17px;line-height:1.55}
+.top img{display:block;width:100%;max-width:560px;height:auto;margin:20px auto 0;border-radius:16px;background:#fff}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:8px 14px;font-weight:600;font-size:15px}
+.stats b{font-family:"Plus Jakarta Sans",sans-serif;font-size:20px;color:var(--auriu);margin-right:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 16px 56px}
+.sec{margin-top:40px}
+.sec>h2{font-weight:800;font-size:clamp(24px,5vw,32px);margin:0 0 6px}
+.sec>p.lead{margin:0 0 18px;color:var(--texto2);font-size:16px;line-height:1.5}
+.cum{background:var(--card);border:1px solid var(--linie);border-top:5px solid var(--cta1);border-radius:16px;padding:18px 20px}
+.cum h2{margin:0 0 10px;font-size:24px}
+.cum ol{margin:0;padding-left:22px;line-height:1.55}
+.cum li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--linie);border-radius:16px;overflow:hidden;display:flex;flex-direction:row;box-shadow:0 4px 14px rgba(12,29,64,.06)}
+.tapa{width:112px;height:auto;flex:none;align-self:flex-start;margin:14px 0 14px 14px;border-radius:8px;border:1px solid var(--linie)}
+.b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1;min-width:0}
+.n{font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--cta1)}
+.b h3{margin:0;font-size:19px}
+.b p{margin:0;font-size:15px;line-height:1.5;color:var(--texto2)}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;background:linear-gradient(90deg,var(--cta1),var(--cta2));color:#fff;font-weight:700;font-size:16px;text-decoration:none;padding:13px 12px;border-radius:12px;min-height:48px;margin-top:auto}
+.btn:hover{filter:brightness(1.08)}
+.ab{font-size:14px;color:var(--texto2);text-align:center;padding:2px}
+.dual{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--linie);border-radius:12px;overflow:hidden;margin:4px 0 14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linie);vertical-align:top;line-height:1.45}
+th{background:var(--chip);color:var(--titlu);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+td:nth-child(1){white-space:nowrap}
+.nota{background:var(--alt);border-left:4px solid var(--verde);border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.5;color:var(--texto)}
+.next{background:linear-gradient(180deg,var(--inchis1),var(--inchis2));color:#fff;border-radius:16px;padding:22px 20px}
+.next h2{margin:0 0 10px;color:var(--auriu);font-size:26px}
+.next ol{margin:0;padding-left:22px;line-height:1.6;font-size:16px}
+.next li{margin-bottom:8px}
+footer{text-align:center;font-size:13px;color:var(--texto2);padding:0 16px 32px;line-height:1.5}
+@media (max-width:420px){.tapa{width:84px;margin:12px 0 12px 12px}.b{padding:12px 12px 14px}.b h3{font-size:18px}th,td{padding:8px}}
+.tapa.sola{display:block;width:100%;max-width:300px;margin:22px auto 0}.uno{max-width:640px}.uno .btn{margin-top:18px}.uno .ab{display:block;margin-top:10px}.btn{white-space:nowrap}@media(max-width:420px){.btn{font-size:14px;padding:13px 6px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <span class="badge">Your access · for life</span>
+  <h1>First Fix to <span>Final Test</span></h1>
+  <p>Your whole manual is here: 6 volumes with over 500 projects, 5 bonuses, your certificate and the updates. Read it online on your phone, tablet or computer, download it to use offline, or print it on A4.</p>
+  <div class="stats"><span><b>506</b>projects</span><span><b>56</b>templates</span><span><b>6</b>volumes</span><span><b>5</b>bonuses</span></div>
+  <img src="img/first-fix-to-final-test.webp" width="960" height="645" alt="First Fix to Final Test · Over 500 Domestic Wiring Projects + 5 Bonuses">
+</header>
+<main class="wrap">
+  <section class="cum">
+    <h2>How to use it</h2>
+    <ol>
+      <li><strong>Online:</strong> tap ‘open in browser’ under any volume and read it on your phone, tablet or computer.</li>
+      <li><strong>Offline:</strong> tap ‘Download PDF’ and save the files to your phone or computer. You can then open them any time, with no internet connection.</li>
+      <li><strong>On paper:</strong> every page prints on A4. Print only the projects you need and keep them in a folder.</li>
+      <li>Save this link: your access is for life, and updates appear here too.</li>
+    </ol>
+  </section>
+
+  <section class="sec" id="manual">
+    <h2>The manual · 6 volumes</h2>
+    <p class="lead">Start with Volume 0: it covers the basics and has the index to every project. Then find the right project for your job in volumes 1–5.</p>
+    <div class="grid">
+<article class="card"><img class="tapa" src="img/0-introduction-and-installation-manual.webp" width="360" height="509" alt="Cover: Volume 0" loading="lazy"><div class="b"><span class="n">Volume 0 · 52 pages</span><h3>Introduction and Installation Manual</h3><p>The basics: an introduction to domestic electrical installations, load calculation, circuit division, the consumer unit, suggested points room by room, the installation manual, safety, the checklist and the index to every project.</p><a class="btn" href="0-introduction-and-installation-manual.pdf" download>⬇ Download PDF</a><a class="ab" href="0-introduction-and-installation-manual.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/1-complete-projects.webp" width="360" height="509" alt="Cover: Volume 1" loading="lazy"><div class="b"><span class="n">Volume 1 · 180 pages</span><h3>Complete Projects</h3><p>44 complete projects, each with a plan, diagram, calculation, materials list and estimate.</p><a class="btn" href="1-complete-projects.pdf" download>⬇ Download PDF</a><a class="ab" href="1-complete-projects.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/2-houses-and-flats.webp" width="360" height="509" alt="Cover: Volume 2" loading="lazy"><div class="b"><span class="n">Volume 2 · 256 pages</span><h3>Houses and Flats</h3><p>124 projects: small and medium houses, two-storey houses and flats.</p><a class="btn" href="2-houses-and-flats.pdf" download>⬇ Download PDF</a><a class="ab" href="2-houses-and-flats.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/3-rooms-and-circuits.webp" width="360" height="509" alt="Cover: Volume 3" loading="lazy"><div class="b"><span class="n">Volume 3 · 192 pages</span><h3>Rooms and Circuits</h3><p>182 projects: interior lighting, sockets and switches, circuits, kitchens, bathrooms, living rooms, bedrooms and utility rooms.</p><a class="btn" href="3-rooms-and-circuits.pdf" download>⬇ Download PDF</a><a class="ab" href="3-rooms-and-circuits.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/4-consumer-units-protection-and-outdoors.webp" width="360" height="509" alt="Cover: Volume 4" loading="lazy"><div class="b"><span class="n">Volume 4 · 166 pages</span><h3>Consumer Units, Protection and Outdoors</h3><p>156 projects: consumer units, outdoor areas and garages, air conditioning, water heating and earthing, RCDs and surge protection.</p><a class="btn" href="4-consumer-units-protection-and-outdoors.pdf" download>⬇ Download PDF</a><a class="ab" href="4-consumer-units-protection-and-outdoors.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/5-templates-quotes-lists-and-client-documents.webp" width="360" height="509" alt="Cover: Volume 5" loading="lazy"><div class="b"><span class="n">Volume 5 · 96 pages</span><h3>Templates: Quotes, Lists and Client Documents</h3><p>56 templates: 20 estimates, 20 materials lists by type of job and 16 quote and presentation templates for clients.</p><a class="btn" href="5-templates-quotes-lists-and-client-documents.pdf" download>⬇ Download PDF</a><a class="ab" href="5-templates-quotes-lists-and-client-documents.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec" id="bonuses">
+    <h2>Your 5 bonuses</h2>
+    <p class="lead">To price your jobs, work safely and read any wiring diagram.</p>
+    <div class="grid">
+<article class="card"><img class="tapa" src="img/bonus-1-automatic-electrical-quote-spreadsheet.webp" width="360" height="508" alt="Cover: Bonus 1" loading="lazy"><div class="b"><span class="n">Bonus 1 of 5 · Excel · 6 sheets</span><h3>Automatic Electrical Quote Spreadsheet</h3><p>Work out materials, labour, profit margin and the final price much more easily.</p><a class="btn" href="bonus-1-automatic-electrical-quote-spreadsheet.xlsx" download>⬇ Download Excel</a><span class="ab">Opens in Microsoft Excel, on a computer.</span></div></article>
+<article class="card"><img class="tapa" src="img/bonus-2-domestic-electrical-materials-list.webp" width="360" height="509" alt="Cover: Bonus 2" loading="lazy"><div class="b"><span class="n">Bonus 2 of 5 · 22 pages</span><h3>Domestic Electrical Materials List</h3><p>Ready-made lists of the main materials used for installation, renovation and maintenance work in homes.</p><a class="btn" href="bonus-2-domestic-electrical-materials-list.pdf" download>⬇ Download PDF</a><a class="ab" href="bonus-2-domestic-electrical-materials-list.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/bonus-3-pricing-guide-for-electrical-work.webp" width="360" height="509" alt="Cover: Bonus 3" loading="lazy"><div class="b"><span class="n">Bonus 3 of 5 · 17 pages</span><h3>What to Charge: A Pricing Guide for Electrical Work</h3><p>Learn to organise your prices so you don’t undercharge or lose money on every job.</p><a class="btn" href="bonus-3-pricing-guide-for-electrical-work.pdf" download>⬇ Download PDF</a><a class="ab" href="bonus-3-pricing-guide-for-electrical-work.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/bonus-4-safety-manual-and-installation-checklists.webp" width="360" height="509" alt="Cover: Bonus 4" loading="lazy"><div class="b"><span class="n">Bonus 4 of 5 · 24 pages</span><h3>Safety Manual and Installation Checklists</h3><p>A practical guide for checking the important points before, during and after the job.</p><a class="btn" href="bonus-4-safety-manual-and-installation-checklists.pdf" download>⬇ Download PDF</a><a class="ab" href="bonus-4-safety-manual-and-installation-checklists.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+<article class="card"><img class="tapa" src="img/bonus-5-read-any-wiring-diagram-and-plan-your-project-in-8-steps.webp" width="360" height="509" alt="Cover: Bonus 5" loading="lazy"><div class="b"><span class="n">Bonus 5 of 5 · 24 pages</span><h3>Read Any Wiring Diagram and Plan Your Project in 8 Steps</h3><p>Learn to read a consumer unit’s single-line diagram and any set of plans, then plan your own complete project in 8 steps.</p><a class="btn" href="bonus-5-read-any-wiring-diagram-and-plan-your-project-in-8-steps.pdf" download>⬇ Download PDF</a><a class="ab" href="bonus-5-read-any-wiring-diagram-and-plan-your-project-in-8-steps.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec dual">
+    <div id="certificate">
+      <h2>Your certificate</h2>
+      <article class="card"><img class="tapa" src="img/certificate.webp" width="360" height="254" alt="Certificate of Completion" loading="lazy"><div class="b"><span class="n">Certificate · 1 page</span><h3>Certificate of Completion</h3><p>Type your name and the date straight into the PDF, or print it and fill it in by hand. It confirms that you have completed the material; it is not a professional qualification.</p><a class="btn" href="certificate.pdf" download>⬇ Download certificate</a><a class="ab" href="certificate.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+    </div>
+    <div id="updates">
+      <h2>Your updates</h2>
+      <article class="card"><img class="tapa" src="img/printable-updates.webp" width="360" height="509" alt="Cover: Printable Updates" loading="lazy"><div class="b"><span class="n">Version 1.0 · 25 December 2026 · 8 pages</span><h3>Printable Updates</h3><p>The version log and the quick reference sheets to print: cable sizes, conductor colours, bathroom zones, mounting heights, tests and symbols.</p><a class="btn" href="printable-updates.pdf" download>⬇ Download PDF</a><a class="ab" href="printable-updates.pdf" target="_blank" rel="noopener">open in browser →</a></div></article>
+    </div>
+  </section>
+
+  <section class="sec" id="versions">
+    <h2>Version log</h2>
+    <table>
+      <thead><tr><th>Version</th><th>Date</th><th>What’s in it</th></tr></thead>
+      <tbody><tr><td><b>v1.0</b></td><td>25 December 2026</td><td>First edition: 6 volumes (506 projects and 56 templates), 5 bonuses, the certificate and the quick reference sheets.</td></tr></tbody>
+    </table>
+    <p class="nota">When we correct a page or add new projects, the new version appears in this table, at the same link. Print only the pages listed under ‘What’s in it’ and put them in your folder in place of the old ones. No need to reprint the whole manual.</p>
+  </section>
+
+  <section class="sec next">
+    <h2>Next step</h2>
+    <ol>
+      <li>Download <strong>Volume 0</strong> and read chapters 1–4, from the basics to load calculation and circuit division.</li>
+      <li>For your next job, find the closest project in the index at the end of Volume 0 and adapt it with the steps in chapter 12.</li>
+      <li>Work out the estimate with <strong>Bonus 1</strong> and set your price with <strong>Bonus 3</strong>.</li>
+      <li>Before you hand over, go through the checklists in <strong>Bonus 4</strong>.</li>
+    </ol>
+  </section>
+</main>
+<footer>Projects based on BS 7671:2018+A4:2026. They are guide templates: adapt them to each home. They do not replace BS 7671 or the work of a competent electrician. Independent publication, not affiliated with or endorsed by the IET or BSI.<br>For your own personal and professional use. Reselling or sharing the files is not allowed.</footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#03102C">
+<title>25 Consumer Units, Before and After · First Fix to Final Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#F7FBFD;--alt:#EDF5FB;--card:#FFFFFF;--chip:#EAF1F8;--texto:#071123;--titlu:#0C1D40;--texto2:#545E6F;--linie:#D7DFE8;--cta1:#024DD6;--cta2:#2981FB;--verde:#00A159;--auriu:#F1BA4B;--inchis1:#03102C;--inchis2:#000418}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fondo);color:var(--texto);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.15;color:var(--titlu)}
+.top{background:linear-gradient(180deg,var(--inchis1),var(--inchis2));color:#fff;text-align:center;padding:34px 16px 30px}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--auriu);color:var(--auriu);padding:6px 14px;border-radius:99px}
+.top h1{color:#fff;font-weight:800;font-size:clamp(24px,5.5vw,38px);margin:14px auto 10px;max-width:860px;text-wrap:balance}
+.top h1 span{color:var(--cta2)}
+.top p{max-width:660px;margin:0 auto;color:#C9D6EA;font-size:17px;line-height:1.55}
+.top img{display:block;width:100%;max-width:560px;height:auto;margin:20px auto 0;border-radius:16px;background:#fff}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.stats span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:8px 14px;font-weight:600;font-size:15px}
+.stats b{font-family:"Plus Jakarta Sans",sans-serif;font-size:20px;color:var(--auriu);margin-right:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 16px 56px}
+.sec{margin-top:40px}
+.sec>h2{font-weight:800;font-size:clamp(24px,5vw,32px);margin:0 0 6px}
+.sec>p.lead{margin:0 0 18px;color:var(--texto2);font-size:16px;line-height:1.5}
+.cum{background:var(--card);border:1px solid var(--linie);border-top:5px solid var(--cta1);border-radius:16px;padding:18px 20px}
+.cum h2{margin:0 0 10px;font-size:24px}
+.cum ol{margin:0;padding-left:22px;line-height:1.55}
+.cum li{margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--linie);border-radius:16px;overflow:hidden;display:flex;flex-direction:row;box-shadow:0 4px 14px rgba(12,29,64,.06)}
+.tapa{width:112px;height:auto;flex:none;align-self:flex-start;margin:14px 0 14px 14px;border-radius:8px;border:1px solid var(--linie)}
+.b{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1;min-width:0}
+.n{font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--cta1)}
+.b h3{margin:0;font-size:19px}
+.b p{margin:0;font-size:15px;line-height:1.5;color:var(--texto2)}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;text-align:center;background:linear-gradient(90deg,var(--cta1),var(--cta2));color:#fff;font-weight:700;font-size:16px;text-decoration:none;padding:13px 12px;border-radius:12px;min-height:48px;margin-top:auto}
+.btn:hover{filter:brightness(1.08)}
+.ab{font-size:14px;color:var(--texto2);text-align:center;padding:2px}
+.dual{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border:1px solid var(--linie);border-radius:12px;overflow:hidden;margin:4px 0 14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linie);vertical-align:top;line-height:1.45}
+th{background:var(--chip);color:var(--titlu);font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+td:nth-child(1){white-space:nowrap}
+.nota{background:var(--alt);border-left:4px solid var(--verde);border-radius:10px;padding:12px 14px;font-size:15px;line-height:1.5;color:var(--texto)}
+.next{background:linear-gradient(180deg,var(--inchis1),var(--inchis2));color:#fff;border-radius:16px;padding:22px 20px}
+.next h2{margin:0 0 10px;color:var(--auriu);font-size:26px}
+.next ol{margin:0;padding-left:22px;line-height:1.6;font-size:16px}
+.next li{margin-bottom:8px}
+footer{text-align:center;font-size:13px;color:var(--texto2);padding:0 16px 32px;line-height:1.5}
+@media (max-width:420px){.tapa{width:84px;margin:12px 0 12px 12px}.b{padding:12px 12px 14px}.b h3{font-size:18px}th,td{padding:8px}}
+.tapa.sola{display:block;width:100%;max-width:300px;margin:22px auto 0}.uno{max-width:640px}.uno .btn{margin-top:18px}.uno .ab{display:block;margin-top:10px}.btn{white-space:nowrap}@media(max-width:420px){.btn{font-size:14px;padding:13px 6px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <span class="badge">Your extra guide</span>
+  <h1>25 Consumer Units, Before and After</h1>
+  <p>Common Faults and How to Put Them Right</p>
+</header>
+<main class="wrap uno">
+  <section class="cum">
+    <p style="margin:0;line-height:1.55">25 cases, each with a before-and-after picture, the problem, the solution and what to check afterwards, plus 10 fitting steps and a final checklist.</p>
+    <img class="tapa sola" src="img/bump-1-25-consumer-units-before-and-after.webp" width="360" height="509" alt="Cover: 25 Consumer Units, Before and After">
+    <a class="btn" href="bump-1-25-consumer-units-before-and-after.pdf" download>⬇ Download PDF (36 pages)</a><a class="ab" href="bump-1-25-consumer-units-before-and-after.pdf" target="_blank" rel="noopener">open in browser →</a>
+  </section>
+  <section class="sec next">
+    <h2>Next step</h2>
+    <ol>
+      <li>Download the PDF and save it to your phone or computer, so you can open it without an internet connection.</li>
+      <li>Open the case closest to the consumer unit you’re working on and compare the two pictures before you start.</li>
+    </ol>
+  </section>
+</main>
+<footer>Based on BS 7671:2018+A4:2026. This guide does not replace BS 7671 or the work of a competent electrician. Independent publication, not affiliated with or endorsed by the IET or BSI.<br>For your own personal and professional use. Reselling or sharing the files is not allowed.</footer>
+</body>
+</html>
